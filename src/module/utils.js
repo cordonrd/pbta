@@ -989,6 +989,7 @@ export async function preloadHandlebarsTemplates() {
 		"systems/pbta/templates/actors/parts/actor-description.hbs",
 		"systems/pbta/templates/actors/parts/actor-header.hbs",
 		"systems/pbta/templates/actors/parts/actor-inventory.hbs",
+		"systems/pbta/templates/actors/parts/actor-tags.hbs",
 		"systems/pbta/templates/actors/parts/actor-movelist.hbs",
 		"systems/pbta/templates/actors/parts/actor-moves.hbs",
 		"systems/pbta/templates/actors/parts/actor-stats.hbs",

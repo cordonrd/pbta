@@ -40,6 +40,7 @@
 					<a class="item" data-tab="description">{{localize "PBTA.Description"}}</a>
 					{{#unless limited}}
 					<a class="item" data-tab="moves">{{localize "PBTA.Moves"}}</a>
+					<a class="item" data-tab="tags">Tags</a>
 					<a class="item" data-tab="equipment">{{localize "PBTA.Equipment"}}</a>
 					{{/unless}}
 				</nav>
@@ -51,6 +52,9 @@
 
 					{{!-- Moves Tab --}}
 					{{> "pbta.actor-movelist" }}
+
+					{{!-- Tags Tab --}}
+					{{> "pbta.actor-tags" }}
 
 					{{!-- Owned Equipment Tab --}}
 					{{> "pbta.actor-inventory" }}

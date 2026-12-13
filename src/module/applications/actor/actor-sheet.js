@@ -57,7 +57,7 @@ export default class PbtaActorSheet extends foundry.appv1.sheets.ActorSheet {
 	 * @returns {Set<string>}
 	 */
 	get unsupportedItemTypes() {
-		return new Set(["npcMove", "tag"]);
+		return new Set(["npcMove"]);
 	}
 
 	/* -------------------------------------------- */
@@ -288,6 +288,7 @@ export default class PbtaActorSheet extends foundry.appv1.sheets.ActorSheet {
 
 		context.moveTypes = {};
 		context.moves = {};
+		context.tags = [];
 
 		let items = context.items;
 
@@ -356,6 +357,8 @@ export default class PbtaActorSheet extends foundry.appv1.sheets.ActorSheet {
 				} else {
 					context.equipment.PBTA_OTHER.push(item);
 				}
+			} else if (item.type === "tag") {
+				context.tags.push(item);
 			}
 		}
 	}
@@ -421,7 +424,7 @@ export default class PbtaActorSheet extends foundry.appv1.sheets.ActorSheet {
 		html.find(".token-modif").on("click", this._onStatTokenClick.bind(this));
 
 		// Quantity.
-		for (const attribute of ["quantity", "uses"]) {
+		for (const attribute of ["quantity", "uses", "value"]) {
 			html.find(`.item-meta .tag--${attribute}`).on({
 				click: this._onUsagesControl.bind(this, `system.${attribute}`, 1),
 				contextmenu: this._onUsagesControl.bind(this, `system.${attribute}`, -1)

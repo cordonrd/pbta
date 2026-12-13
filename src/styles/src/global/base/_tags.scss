@@ -20,7 +20,8 @@
   list-style-type: none;
 
   &.tag--quantity,
-  &.tag--uses {
+  &.tag--uses,
+  &.tag--value {
     cursor: pointer;
   }
 }
