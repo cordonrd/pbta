@@ -40,7 +40,7 @@ Hooks.once("init", async function () {
 	CONFIG.Item.dataModels.move = dataModels.MoveData;
 	CONFIG.Item.dataModels.npcMove = dataModels.NpcMoveData;
 	CONFIG.Item.dataModels.playbook = dataModels.PlaybookData;
-	CONFIG.Item.dataModels.tag = dataModels.ItemData;
+	CONFIG.Item.dataModels.tag = dataModels.TagData;
 
 	CONFIG.Dice.RollPbtA = dice.RollPbtA;
 	CONFIG.Dice.rolls.push(dice.RollPbtA);

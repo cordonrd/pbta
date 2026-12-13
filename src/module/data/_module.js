@@ -7,4 +7,4 @@ export { default as MoveData } from "./item/move.js";
 export { default as NpcMoveData } from "./item/npcMove.js";
 export { default as PlaybookData } from "./item/playbook.js";
 export { ItemTemplateData as ItemData } from "./item/templates/item.js";
-
+export { default as TagData } from "./item/tag.js";

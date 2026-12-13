@@ -556,7 +556,6 @@ export default class ItemPbta extends Item {
 			// Register supported types
 			for (const type of this.TYPES) {
 				if (type === "base") continue;
-				if (type === "tag") continue;
 				if (types && !types.includes(type)) continue;
 				let label = CONFIG[this.documentName]?.typeLabels?.[type];
 				label = label && game.i18n.has(label) ? game.i18n.localize(label) : type;
